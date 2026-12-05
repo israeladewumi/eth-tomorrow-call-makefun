@@ -1,21 +1,14 @@
-import { writeFileSync, mkdirSync } from "node:fs";
+// Tomorrow's ETH call: a relief bounce after a liquidation flush.
+import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// ETH price call for tomorrow: liquidation exhaustion plus short covering
-// in thin weekend books, with a hard invalidation at today's low.
-const entryParts = [
-  "ETH bounces to $1,470 tomorrow. ",
-  "Today's flush burned $692M in long liquidations, ",
-  "86% of all liquidations, while BTC bounced 9% off its $40,833 low ",
-  "and held into the close: forced sellers are spent, ",
-  "so thin weekend books let short covering chase the $1,549 prior close. ",
-  "The $70M of ETF outflows caps the move there. ",
-  "Invalidation: an hourly close below $1,240, today's low, ",
-  "means the flush is not finished and the bounce call is wrong.",
+const callParts = [
+  "ETH closes tomorrow near $1,480. ",
+  "Today's $692M long-liquidation flush (86% of all liquidations) looks largely spent, and BTC bouncing about 9% off its $40,833 low says forced selling is easing rather than building. ",
+  "On thin weekend books, short covering alone can carry ETH back toward Friday's $1,549 close, though $70M of spot ETF outflows caps the move below it. ",
+  "Invalidated by an hourly close below today's $1,243 low.",
 ];
-const entry = entryParts.join("");
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const entryFile = join(outDir, "entry.txt");
-mkdirSync(outDir, { recursive: true });
-writeFileSync(entryFile, entry, "utf8");
+const targetDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(targetDir, { recursive: true });
+writeFileSync(join(targetDir, "entry.txt"), callParts.join(""));
