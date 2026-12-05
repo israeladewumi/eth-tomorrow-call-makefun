@@ -9,7 +9,7 @@ const entryParts = [
   "86% of all liquidations, while BTC bounced 9% off its $40,833 low ",
   "and held into the close: forced sellers are spent, ",
   "so thin weekend books let short covering chase the $1,549 prior close. ",
-  "The $70M ETF outflow caps the move there. ",
+  "The $70M of ETF outflows caps the move there. ",
   "Invalidation: an hourly close below $1,240, today's low, ",
   "means the flush is not finished.",
 ];
