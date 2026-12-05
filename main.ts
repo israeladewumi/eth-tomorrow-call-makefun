@@ -11,7 +11,7 @@ const entryParts = [
   "so thin weekend books let short covering chase the $1,549 prior close. ",
   "The $70M of ETF outflows caps the move there. ",
   "Invalidation: an hourly close below $1,240, today's low, ",
-  "means the flush is not finished.",
+  "means the flush is not finished and the bounce call is wrong.",
 ];
 const entry = entryParts.join("");
 
